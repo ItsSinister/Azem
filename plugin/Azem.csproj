@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.6.1.0</Version>
+    <Author>ItsSinister</Author>
+    <Name>Azem</Name>
+    <Punchline>Soft-engage raid companion — kind parties, role briefs, and private after-duty coaching.</Punchline>
+    <Description>Azem helps players believe raiding is for them. Find teaching / no-parse / first-timer parties, list yourself with culture tags, read plain-language fight and role briefs, hover raid lingo (mit, GCD, markers), and get private after-duty coaching from casts and telegraphs — pride, never shame. No parse scoreboards.</Description>
+    <Tags>raid;learning;party finder;mentor;sprout;soft engage;role guide;coaching</Tags>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="..\content\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>content\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </Content>
+  </ItemGroup>
+</Project>
