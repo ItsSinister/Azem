@@ -21,7 +21,7 @@ Azem helps players believe raiding is for them — tagged learning parties, plai
 Supabase project: `ayvgnjqapagczjfylzbs`  
 URL: `https://ayvgnjqapagczjfylzbs.supabase.co`
 
-Publishable/anon key only (baked in `SupabaseConfig` / settings). Never ship the secret key.
+Publishable/anon key only (baked in `SupabaseConfig` / settings).
 
 ## Build
 
